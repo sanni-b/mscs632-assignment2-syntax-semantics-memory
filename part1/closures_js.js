@@ -26,4 +26,4 @@ console.log("Second call:", counter2());
 console.log("\nCounter 1 resumed:");
 console.log("Fourth call:", counter1());
 
-// Run with: node closures_js.js
+

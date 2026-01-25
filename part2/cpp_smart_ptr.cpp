@@ -64,5 +64,4 @@ int main() {
     return 0;
 }
 
-// Run with: g++ cpp_smart_ptr.cpp && ./a.out
-// Smart pointers use RAII: memory automatically freed when pointer goes out of scope
+

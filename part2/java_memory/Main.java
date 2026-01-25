@@ -51,4 +51,3 @@ public class Main {
     }
 }
 
-// Run with: javac Main.java && java Main

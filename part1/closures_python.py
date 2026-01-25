@@ -27,4 +27,4 @@ print(f"Second call: {counter2()}")
 print("\nCounter 1 resumed:")
 print(f"Fourth call: {counter1()}")
 
-# Run with: python closures_python.py
+

@@ -59,5 +59,3 @@ int main() {
     return 0;
 }
 
-// Run with: g++ cpp_manual_new_delete.cpp && ./a.out
-// Note: If delete is forgotten, memory leak occurs (use Valgrind to detect)

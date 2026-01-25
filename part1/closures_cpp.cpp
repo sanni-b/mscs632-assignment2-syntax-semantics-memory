@@ -46,4 +46,4 @@ int main() {
     return 0;
 }
 
-// Run with: g++ closures_cpp.cpp && ./a.out
+

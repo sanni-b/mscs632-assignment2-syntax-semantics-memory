@@ -45,4 +45,3 @@ fn print_vector(v: &Vec<i32>) {
     // Borrowed reference doesn't own the data, so no deallocation here
 }
 
-// Run with: rustc rust_memory.rs && ./rust_memory
